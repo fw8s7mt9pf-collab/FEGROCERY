@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-11-29T16:59:43.815Z",
-  "sourceGeneratedAt": "2026-11-29T16:59:37.699Z",
-  "sourceCandidateCount": 67,
+  "generatedAt": "2026-11-29T21:47:05.064Z",
+  "sourceGeneratedAt": "2026-11-29T21:46:55.377Z",
+  "sourceCandidateCount": 68,
   "sourceSkippedCount": 0,
   "sourceSkipped": [],
-  "publicDealCount": 67,
+  "publicDealCount": 68,
   "expiredDealCount": 0,
-  "warningCount": 49,
+  "warningCount": 50,
   "warnings": [
-    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-932360936-1516015773757247-2249269752165440440-n-jpg: Categoria inferida com baixa confianca.",
+    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-932943460-1639479651551037-7932629206884528554-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
+    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933422377-1639478548217814-5236854199062222739-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-11-card-acougue-2-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-11-ofertas-de-27-11-ate-29-11-2026-1-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-11-ofertas-de-27-11-ate-29-11-2026-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -61,12 +62,13 @@
   "ocr": {
     "provider": "mistral-ocr",
     "enabled": true,
-    "attempted": 7,
+    "attempted": 8,
     "succeeded": 0,
-    "failed": 7,
+    "failed": 8,
     "skipped": 60,
     "errors": [
-      "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-932360936-1516015773757247-2249269752165440440-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
+      "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-932943460-1639479651551037-7932629206884528554-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
+      "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933422377-1639478548217814-5236854199062222739-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-11-card-acougue-2-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-11-ofertas-de-27-11-ate-29-11-2026-1-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-11-ofertas-de-27-11-ate-29-11-2026-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
@@ -81,7 +83,7 @@
     "attempted": 0,
     "succeeded": 0,
     "failed": 0,
-    "skipped": 67,
+    "skipped": 68,
     "errors": []
   }
 }
