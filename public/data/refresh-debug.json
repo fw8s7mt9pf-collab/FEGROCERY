@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T05:55:17.094Z",
-  "sourceGeneratedAt": "2026-12-02T05:55:08.341Z",
-  "sourceCandidateCount": 64,
+  "generatedAt": "2026-12-02T12:28:52.879Z",
+  "sourceGeneratedAt": "2026-12-02T12:28:46.920Z",
+  "sourceCandidateCount": 71,
   "sourceSkippedCount": 0,
   "sourceSkipped": [],
-  "publicDealCount": 64,
+  "publicDealCount": 71,
   "expiredDealCount": 0,
-  "warningCount": 50,
+  "warningCount": 51,
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-929853641-1642012867964382-2261020618721795861-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933122465-1639485241550478-9181254899622970628-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -18,6 +18,7 @@
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-horti-01-12-ate-02-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-3-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-horti-01-12-ate-02-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-1-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-horti-01-12-ate-02-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
+    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2715931: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2715920: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2545157: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2374703: Categoria inferida com baixa confianca.",
@@ -65,7 +66,7 @@
     "attempted": 10,
     "succeeded": 0,
     "failed": 10,
-    "skipped": 54,
+    "skipped": 61,
     "errors": [
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-929853641-1642012867964382-2261020618721795861-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933122465-1639485241550478-9181254899622970628-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
@@ -85,7 +86,7 @@
     "attempted": 0,
     "succeeded": 0,
     "failed": 0,
-    "skipped": 64,
+    "skipped": 71,
     "errors": []
   }
 }
