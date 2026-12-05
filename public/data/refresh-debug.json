@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T17:18:41.421Z",
-  "sourceGeneratedAt": "2026-12-05T17:18:36.887Z",
+  "generatedAt": "2026-12-05T21:55:03.666Z",
+  "sourceGeneratedAt": "2026-12-05T21:54:59.397Z",
   "sourceCandidateCount": 89,
   "sourceSkippedCount": 1,
   "sourceSkipped": [
@@ -88,7 +88,7 @@
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-4-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-6-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-9-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-      "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-8-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
+      "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-8-png: Mistral OCR returned 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-5-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-7-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-2-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
