@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T01:43:04.378Z",
-  "sourceGeneratedAt": "2026-12-06T01:42:58.637Z",
-  "sourceCandidateCount": 89,
+  "generatedAt": "2026-12-06T17:16:12.762Z",
+  "sourceGeneratedAt": "2026-12-06T17:16:07.304Z",
+  "sourceCandidateCount": 88,
   "sourceSkippedCount": 1,
   "sourceSkipped": [
     "Reused previous candidates for: Grupo Roxo."
   ],
-  "publicDealCount": 89,
+  "publicDealCount": 88,
   "expiredDealCount": 0,
   "warningCount": 64,
   "warnings": [
@@ -81,7 +81,7 @@
     "attempted": 20,
     "succeeded": 0,
     "failed": 20,
-    "skipped": 69,
+    "skipped": 68,
     "errors": [
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-1-novo-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-3-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
@@ -111,7 +111,7 @@
     "attempted": 0,
     "succeeded": 0,
     "failed": 0,
-    "skipped": 89,
+    "skipped": 88,
     "errors": []
   }
 }
