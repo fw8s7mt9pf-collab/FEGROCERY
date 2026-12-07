@@ -1,134 +1,380 @@
 {
-  "generatedAt": "2026-12-07T01:53:14.918Z",
+  "generatedAt": "2026-12-07T21:58:34.206Z",
   "candidates": [
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-1-novo-png",
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933122253-1647618370737165-748853374813619483-n-jpg",
+      "supermarket": "Grupo Roxo",
+      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
+      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933122253_1647618370737165_748853374813619483_n.jpg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "Ofertas de Início de Semana ROXO💜💜💜",
+      "rawCaption": "Ofertas de Início de Semana ROXO💜💜💜",
+      "mediaType": "carousel_album"
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-934671328-1648355667330102-3175958662401846854-n-jpg",
+      "supermarket": "Grupo Roxo",
+      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
+      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/934671328_1648355667330102_3175958662401846854_n.jpg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "Ofertas inicio de semana ROXO 🟣🛒",
+      "rawCaption": "Ofertas inicio de semana ROXO 🟣🛒",
+      "mediaType": "carousel_album"
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933165640-1647617557403913-6642077823653066840-n-jpg",
+      "supermarket": "Grupo Roxo",
+      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
+      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933165640_1647617557403913_6642077823653066840_n.jpg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "Ofertas de Início de Semana ROXO💜💜💜",
+      "rawCaption": "Ofertas de Início de Semana ROXO💜💜💜",
+      "mediaType": "carousel_album"
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933165016-1647616594070676-1557129181260676693-n-jpg",
+      "supermarket": "Grupo Roxo",
+      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
+      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933165016_1647616594070676_1557129181260676693_n.jpg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "Ofertas de Início de Semana ROXO💜💜💜",
+      "rawCaption": "Ofertas de Início de Semana ROXO💜💜💜",
+      "mediaType": "carousel_album"
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-932087790-1647615784070757-5472795868741859614-n-jpg",
+      "supermarket": "Grupo Roxo",
+      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
+      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/932087790_1647615784070757_5472795868741859614_n.jpg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "Ofertas de Início de Semana ROXO💜💜💜",
+      "rawCaption": "Ofertas de Início de Semana ROXO💜💜💜",
+      "mediaType": "carousel_album"
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933123384-1647614697404199-6539833617371783188-n-jpg",
+      "supermarket": "Grupo Roxo",
+      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
+      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933123384_1647614697404199_6539833617371783188_n.jpg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "Ofertas de Início de Semana ROXO💜💜💜",
+      "rawCaption": "Ofertas de Início de Semana ROXO💜💜💜",
+      "mediaType": "carousel_album"
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933423901-1647613374070998-2642822557912132074-n-jpg",
+      "supermarket": "Grupo Roxo",
+      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
+      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933423901_1647613374070998_2642822557912132074_n.jpg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "Ofertas de Início de Semana ROXO💜💜💜",
+      "rawCaption": "Ofertas de Início de Semana ROXO💜💜💜",
+      "mediaType": "carousel_album"
+    },
+    {
+      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-segunda-07-12-26-1-png",
       "supermarket": "Krolow",
       "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-1-novo.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/SEGUNDA-07_12_26-1.png",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "Ofertas Krolow",
       "rawCaption": "Ofertas Krolow",
       "mediaType": "png"
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-3-png",
+      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-segunda-07-12-26-2-png",
       "supermarket": "Krolow",
       "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-3.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/SEGUNDA-07_12_26-2.png",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "Ofertas Krolow",
       "rawCaption": "Ofertas Krolow",
       "mediaType": "png"
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-4-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-4.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2680734",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/954/087/thumb/RackMultipart20261022-63962-j6atb9.png",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "SACO DE BATATA BRANCA E ROSA 25KG",
+      "rawCaption": "SACO DE BATATA BRANCA E ROSA 25KG. SACO DE BATATA BRANCA E ROSA 25KG. Por Unidade. Expira em 3 dias. R$ 92,25",
+      "mediaType": "png",
+      "parsedListing": {
+        "productNames": [
+          "SACO DE BATATA BRANCA E ROSA 25KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 124.75,
+        "dealPrice": 92.25,
+        "unitText": "Por Unidade"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-6-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-6.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1620597",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/079/283/thumb/discount_image_a642b8fdc27a49b7.jpeg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "MAMÃO FORMOSA KG",
+      "rawCaption": "MAMÃO FORMOSA KG. MAMÃO FORMOSA KG. Por Quilograma. Expira em 3 dias. R$ 7,99",
+      "mediaType": "jpeg",
+      "parsedListing": {
+        "productNames": [
+          "MAMÃO FORMOSA KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 8.99,
+        "dealPrice": 7.99,
+        "unitText": "Por Quilograma"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-9-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-9.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2306367",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/663/094/thumb/discount_image_0089a10b551ef28a.png",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "MANGA TOMMY KG",
+      "rawCaption": "MANGA TOMMY KG. MANGA TOMMY KG. Por Quilograma. Expira em 3 dias. R$ 3,99",
+      "mediaType": "png",
+      "parsedListing": {
+        "productNames": [
+          "MANGA TOMMY KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 5.49,
+        "dealPrice": 3.99,
+        "unitText": "Por Quilograma"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-8-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-8.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2514224",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/829/334/thumb/discount_image_8b9b283a60e15f33.png",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "LARANJA UMBIGO KG",
+      "rawCaption": "LARANJA UMBIGO KG. LARANJA UMBIGO KG. Por Quilograma. Expira em 3 dias. R$ 4,99",
+      "mediaType": "png",
+      "parsedListing": {
+        "productNames": [
+          "LARANJA UMBIGO KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 6.99,
+        "dealPrice": 4.99,
+        "unitText": "Por Quilograma"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-5-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-5.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1780322",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/217/004/thumb/discount_image_3f48e9788118db58.jpeg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "LARANJA SUCO KG",
+      "rawCaption": "LARANJA SUCO KG. LARANJA SUCO KG. Por Quilograma. Expira em 3 dias. R$ 2,49",
+      "mediaType": "jpeg",
+      "parsedListing": {
+        "productNames": [
+          "LARANJA SUCO KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 3.49,
+        "dealPrice": 2.49,
+        "unitText": "Por Quilograma"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-7-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-7.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2575454",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/876/989/thumb/RackMultipart20260724-54792-qcoaep.jfif",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "MAÇA FUJI KG",
+      "rawCaption": "MAÇA FUJI KG. MAÇA FUJI KG. Por Quilograma. Expira em 3 dias. R$ 5,49",
+      "mediaType": "jfif",
+      "parsedListing": {
+        "productNames": [
+          "MAÇA FUJI KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 6.98,
+        "dealPrice": 5.49,
+        "unitText": "Por Quilograma"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-2-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-2.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1802342",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/233/606/thumb/discount_image_2c67eb9c91146986.jpeg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "MAÇÃ GALA PROMOÇÃO KG",
+      "rawCaption": "MAÇÃ GALA PROMOÇÃO KG. MAÇÃ GALA PROMOÇÃO KG. Por Quilograma. Expira em 3 dias. R$ 2,99",
+      "mediaType": "jpeg",
+      "parsedListing": {
+        "productNames": [
+          "MAÇÃ GALA PROMOÇÃO KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 3.99,
+        "dealPrice": 2.99,
+        "unitText": "Por Quilograma"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-12-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-12.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1642743",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/093/977/thumb/discount_image_53351691f48c8b1a.png",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "CENOURA KG",
+      "rawCaption": "CENOURA KG. CENOURA KG. Por Quilograma. Expira em 3 dias. R$ 4,79",
+      "mediaType": "png",
+      "parsedListing": {
+        "productNames": [
+          "CENOURA KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 6.99,
+        "dealPrice": 4.79,
+        "unitText": "Por Quilograma"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-10-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/card-10.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2677525",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/951/534/thumb/discount_image_0ff24f489745c8bf.jpeg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "PÊSSEGO BRANCO KG",
+      "rawCaption": "PÊSSEGO BRANCO KG. PÊSSEGO BRANCO KG. Por Unidade. Expira em 3 dias. R$ 5,99",
+      "mediaType": "jpeg",
+      "parsedListing": {
+        "productNames": [
+          "PÊSSEGO BRANCO KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 7.98,
+        "dealPrice": 5.99,
+        "unitText": "Por Unidade"
+      }
     },
     {
-      "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-dia-k-12-png",
-      "supermarket": "Krolow",
-      "sourceUrl": "https://macroatacadokrolow.com.br/",
-      "imageUrl": "https://macroatacadokrolow.com.br/wp-content/uploads/2026/12/dia-k-12.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "Ofertas Krolow",
-      "rawCaption": "Ofertas Krolow",
-      "mediaType": "png"
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1551084",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/025/936/thumb/discount_image_a17fc559312375ad.jpeg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "BANDEJA DE OVO BRANCO C/20 UN",
+      "rawCaption": "BANDEJA DE OVO BRANCO C/20 UN. BANDEJA DE OVO BRANCO C/20 UN. Por Unidade. Expira em 3 dias. R$ 7,99",
+      "mediaType": "jpeg",
+      "parsedListing": {
+        "productNames": [
+          "BANDEJA DE OVO BRANCO C/20 UN"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 10.99,
+        "dealPrice": 7.99,
+        "unitText": "Por Unidade"
+      }
+    },
+    {
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1620582",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/079/269/thumb/discount_image_ea0ce91e380ca5bd.jpeg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "ALFACE UN",
+      "rawCaption": "ALFACE UN. ALFACE UN. Por Unidade. Expira em 3 dias. R$ 0,99",
+      "mediaType": "jpeg",
+      "parsedListing": {
+        "productNames": [
+          "ALFACE UN"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 1.49,
+        "dealPrice": 0.99,
+        "unitText": "Por Unidade"
+      }
+    },
+    {
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1963941",
+      "supermarket": "Mercado Prado",
+      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
+      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/375/393/thumb/discount_image_689d1384375ec9cc.jpeg",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
+      "rawTitle": "COUVE VERDE MOLHO UN",
+      "rawCaption": "COUVE VERDE MOLHO UN. COUVE VERDE MOLHO UN. Por Unidade. Expira em 3 dias. R$ 1,39",
+      "mediaType": "jpeg",
+      "parsedListing": {
+        "productNames": [
+          "COUVE VERDE MOLHO UN"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-11T02:59:59.000Z"
+      },
+      "structuredOffer": {
+        "regularPrice": 1.99,
+        "dealPrice": 1.39,
+        "unitText": "Por Unidade"
+      }
     },
     {
       "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2272706",
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/637/859/thumb/discount_image_b634fee84e4db2af.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "LINGUIÇA AURORA DE CHURRASCO DE 700GR",
-      "rawCaption": "LINGUIÇA AURORA DE CHURRASCO DE 700GR. LINGUIÇA AURORA DE CHURRASCO DE 700GR. Por Unidade. Expira amanhã. R$ 10,99",
+      "rawCaption": "LINGUIÇA AURORA DE CHURRASCO DE 700GR. LINGUIÇA AURORA DE CHURRASCO DE 700GR. Por Unidade. Expira Hoje. R$ 10,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -149,9 +395,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/968/450/thumb/RackMultipart20261111-11957-1sn0bz4.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "QUEIJO MUSSARELA DÁLIA 300G",
-      "rawCaption": "QUEIJO MUSSARELA DÁLIA 300G. QUEIJO MUSSARELA DÁLIA 300G. Por Unidade. Expira amanhã. R$ 9,99",
+      "rawCaption": "QUEIJO MUSSARELA DÁLIA 300G. QUEIJO MUSSARELA DÁLIA 300G. Por Unidade. Expira Hoje. R$ 9,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -172,9 +418,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/762/051/thumb/RackMultipart20260930-16398-1saybd1.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "LINGUIÇA DE FRANGO MAIS FRANGO DE 700GR",
-      "rawCaption": "LINGUIÇA DE FRANGO MAIS FRANGO DE 700GR. LINGUIÇA DE FRANGO MAIS FRANGO DE 700GR. Por Unidade. Expira amanhã. R$ 9,99",
+      "rawCaption": "LINGUIÇA DE FRANGO MAIS FRANGO DE 700GR. LINGUIÇA DE FRANGO MAIS FRANGO DE 700GR. Por Unidade. Expira Hoje. R$ 9,99",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -195,9 +441,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/676/033/thumb/discount_image_4d0c634b12d8da6b.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "LOMBO SUÍNO SEM PELE AURORA KG",
-      "rawCaption": "LOMBO SUÍNO SEM PELE AURORA KG. LOMBO SUÍNO SEM PELE AURORA KG. Por Quilograma. Expira amanhã. R$ 19,90",
+      "rawCaption": "LOMBO SUÍNO SEM PELE AURORA KG. LOMBO SUÍNO SEM PELE AURORA KG. Por Quilograma. Expira Hoje. R$ 19,90",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -218,9 +464,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/974/004/thumb/RackMultipart20261119-65300-bgns59.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "PRESUNTO LEBON FATIADO KG",
-      "rawCaption": "PRESUNTO LEBON FATIADO KG. PRESUNTO LEBON FATIADO KG. Por Quilograma. Expira amanhã. R$ 19,90",
+      "rawCaption": "PRESUNTO LEBON FATIADO KG. PRESUNTO LEBON FATIADO KG. Por Quilograma. Expira Hoje. R$ 19,90",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -241,9 +487,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/968/296/thumb/RackMultipart20261205-14914-1q90j5f.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "MORTADELA AURORA KG",
-      "rawCaption": "MORTADELA AURORA KG. MORTADELA AURORA KG. Por Quilograma. Expira amanhã. R$ 7,99",
+      "rawCaption": "MORTADELA AURORA KG. MORTADELA AURORA KG. Por Quilograma. Expira Hoje. R$ 7,99",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -264,9 +510,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/733/919/thumb/discount_image_05915441ecfab095.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ÁGUA FLUA SEM GÁS DE 500ML",
-      "rawCaption": "ÁGUA FLUA SEM GÁS DE 500ML. ÁGUA FLUA SEM GÁS DE 500ML. Por Unidade. Expira em 25 dias. R$ 0,79",
+      "rawCaption": "ÁGUA FLUA SEM GÁS DE 500ML. ÁGUA FLUA SEM GÁS DE 500ML. Por Unidade. Expira em 24 dias. R$ 0,79",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -287,9 +533,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/671/071/thumb/discount_image_ea0ef9463f644d4f.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ÁGUA FLUA COM GÁS DE 500ML",
-      "rawCaption": "ÁGUA FLUA COM GÁS DE 500ML. ÁGUA FLUA COM GÁS DE 500ML. Por Unidade. Expira em 25 dias. R$ 0,89",
+      "rawCaption": "ÁGUA FLUA COM GÁS DE 500ML. ÁGUA FLUA COM GÁS DE 500ML. Por Unidade. Expira em 24 dias. R$ 0,89",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -310,9 +556,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/979/209/thumb/discount_image_76f3b2407374631a.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "BACON EM FATIAS SEARA 250G",
-      "rawCaption": "BACON EM FATIAS SEARA 250G. BACON EM FATIAS SEARA 250G. Por Unidade. Expira em 4 dias. R$ 9,99",
+      "rawCaption": "BACON EM FATIAS SEARA 250G. BACON EM FATIAS SEARA 250G. Por Unidade. Expira em 3 dias. R$ 9,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -333,9 +579,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/974/018/thumb/RackMultipart20261119-1084-1k6d2j5.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "CHOPP BAIRRISTA  1L",
-      "rawCaption": "CHOPP BAIRRISTA  1L. CHOPP BAIRRISTA  1L. Por Unidade. Expira amanhã. R$ 7,99",
+      "rawCaption": "CHOPP BAIRRISTA  1L. CHOPP BAIRRISTA  1L. Por Unidade. Expira Hoje. R$ 7,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -352,36 +598,13 @@
       }
     },
     {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2680734",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/954/087/thumb/RackMultipart20261022-63962-j6atb9.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "SACO DE BATATA BRANCA E ROSA 25KG",
-      "rawCaption": "SACO DE BATATA BRANCA E ROSA 25KG. SACO DE BATATA BRANCA E ROSA 25KG. Por Unidade. Expira amanhã. R$ 92,25",
-      "mediaType": "png",
-      "parsedListing": {
-        "productNames": [
-          "SACO DE BATATA BRANCA E ROSA 25KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 124.75,
-        "dealPrice": 92.25,
-        "unitText": "Por Unidade"
-      }
-    },
-    {
       "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1976166",
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/386/359/thumb/RackMultipart20260925-46058-ic0f7r.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "BATATA BRANCA PROMOÇÃO KG",
-      "rawCaption": "BATATA BRANCA PROMOÇÃO KG. BATATA BRANCA PROMOÇÃO KG. Por Quilograma. Expira amanhã. R$ 3,69",
+      "rawCaption": "BATATA BRANCA PROMOÇÃO KG. BATATA BRANCA PROMOÇÃO KG. Por Quilograma. Expira Hoje. R$ 3,69",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -398,197 +621,13 @@
       }
     },
     {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1620597",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/079/283/thumb/discount_image_a642b8fdc27a49b7.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "MAMÃO FORMOSA KG",
-      "rawCaption": "MAMÃO FORMOSA KG. MAMÃO FORMOSA KG. Por Quilograma. Expira amanhã. R$ 7,99",
-      "mediaType": "jpeg",
-      "parsedListing": {
-        "productNames": [
-          "MAMÃO FORMOSA KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 8.99,
-        "dealPrice": 7.99,
-        "unitText": "Por Quilograma"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2306367",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/663/094/thumb/discount_image_0089a10b551ef28a.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "MANGA TOMMY KG",
-      "rawCaption": "MANGA TOMMY KG. MANGA TOMMY KG. Por Quilograma. Expira amanhã. R$ 3,99",
-      "mediaType": "png",
-      "parsedListing": {
-        "productNames": [
-          "MANGA TOMMY KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 5.49,
-        "dealPrice": 3.99,
-        "unitText": "Por Quilograma"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2514224",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/829/334/thumb/discount_image_8b9b283a60e15f33.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "LARANJA UMBIGO KG",
-      "rawCaption": "LARANJA UMBIGO KG. LARANJA UMBIGO KG. Por Quilograma. Expira amanhã. R$ 4,99",
-      "mediaType": "png",
-      "parsedListing": {
-        "productNames": [
-          "LARANJA UMBIGO KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 6.99,
-        "dealPrice": 4.99,
-        "unitText": "Por Quilograma"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1780322",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/217/004/thumb/discount_image_3f48e9788118db58.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "LARANJA SUCO KG",
-      "rawCaption": "LARANJA SUCO KG. LARANJA SUCO KG. Por Quilograma. Expira amanhã. R$ 2,49",
-      "mediaType": "jpeg",
-      "parsedListing": {
-        "productNames": [
-          "LARANJA SUCO KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 3.49,
-        "dealPrice": 2.49,
-        "unitText": "Por Quilograma"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2575454",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/876/989/thumb/RackMultipart20260724-54792-qcoaep.jfif",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "MAÇA FUJI KG",
-      "rawCaption": "MAÇA FUJI KG. MAÇA FUJI KG. Por Quilograma. Expira amanhã. R$ 5,49",
-      "mediaType": "jfif",
-      "parsedListing": {
-        "productNames": [
-          "MAÇA FUJI KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 6.98,
-        "dealPrice": 5.49,
-        "unitText": "Por Quilograma"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1802342",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/233/606/thumb/discount_image_2c67eb9c91146986.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "MAÇÃ GALA PROMOÇÃO KG",
-      "rawCaption": "MAÇÃ GALA PROMOÇÃO KG. MAÇÃ GALA PROMOÇÃO KG. Por Quilograma. Expira amanhã. R$ 2,99",
-      "mediaType": "jpeg",
-      "parsedListing": {
-        "productNames": [
-          "MAÇÃ GALA PROMOÇÃO KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 3.99,
-        "dealPrice": 2.99,
-        "unitText": "Por Quilograma"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1642743",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/093/977/thumb/discount_image_53351691f48c8b1a.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "CENOURA KG",
-      "rawCaption": "CENOURA KG. CENOURA KG. Por Quilograma. Expira amanhã. R$ 4,79",
-      "mediaType": "png",
-      "parsedListing": {
-        "productNames": [
-          "CENOURA KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 6.99,
-        "dealPrice": 4.79,
-        "unitText": "Por Quilograma"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2677525",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/951/534/thumb/discount_image_0ff24f489745c8bf.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "PÊSSEGO BRANCO KG",
-      "rawCaption": "PÊSSEGO BRANCO KG. PÊSSEGO BRANCO KG. Por Unidade. Expira amanhã. R$ 5,99",
-      "mediaType": "jpeg",
-      "parsedListing": {
-        "productNames": [
-          "PÊSSEGO BRANCO KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 7.98,
-        "dealPrice": 5.99,
-        "unitText": "Por Unidade"
-      }
-    },
-    {
       "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1998406",
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/405/884/thumb/discount_image_c73eb49f9040b821.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "BRÓCOLIS UN",
-      "rawCaption": "BRÓCOLIS UN. BRÓCOLIS UN. Por Unidade. Expira amanhã. R$ 2,99",
+      "rawCaption": "BRÓCOLIS UN. BRÓCOLIS UN. Por Unidade. Expira Hoje. R$ 2,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -605,82 +644,13 @@
       }
     },
     {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1551084",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/025/936/thumb/discount_image_a17fc559312375ad.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "BANDEJA DE OVO BRANCO C/20 UN",
-      "rawCaption": "BANDEJA DE OVO BRANCO C/20 UN. BANDEJA DE OVO BRANCO C/20 UN. Por Unidade. Expira amanhã. R$ 7,99",
-      "mediaType": "jpeg",
-      "parsedListing": {
-        "productNames": [
-          "BANDEJA DE OVO BRANCO C/20 UN"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 10.99,
-        "dealPrice": 7.99,
-        "unitText": "Por Unidade"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1620582",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/079/269/thumb/discount_image_ea0ce91e380ca5bd.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "ALFACE UN",
-      "rawCaption": "ALFACE UN. ALFACE UN. Por Unidade. Expira amanhã. R$ 0,99",
-      "mediaType": "jpeg",
-      "parsedListing": {
-        "productNames": [
-          "ALFACE UN"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 1.49,
-        "dealPrice": 0.99,
-        "unitText": "Por Unidade"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1963941",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/375/393/thumb/discount_image_689d1384375ec9cc.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "COUVE VERDE MOLHO UN",
-      "rawCaption": "COUVE VERDE MOLHO UN. COUVE VERDE MOLHO UN. Por Unidade. Expira amanhã. R$ 1,39",
-      "mediaType": "jpeg",
-      "parsedListing": {
-        "productNames": [
-          "COUVE VERDE MOLHO UN"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 1.99,
-        "dealPrice": 1.39,
-        "unitText": "Por Unidade"
-      }
-    },
-    {
       "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2214304",
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/590/436/thumb/discount_image_46c18328a6d707f2.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ABACAXI UN",
-      "rawCaption": "ABACAXI UN. ABACAXI UN. Por Unidade. Expira amanhã. R$ 7,49",
+      "rawCaption": "ABACAXI UN. ABACAXI UN. Por Unidade. Expira Hoje. R$ 7,49",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -701,9 +671,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/671/075/thumb/RackMultipart20261203-47947-vipphe.jfif",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ESPUMANTE SAN MARTIN MOSCATEL E ROSE 660ML",
-      "rawCaption": "ESPUMANTE SAN MARTIN MOSCATEL E ROSE 660ML. ESPUMANTE SAN MARTIN MOSCATEL E ROSE 660ML. Por Unidade. Expira em 8 dias. R$ 17,90",
+      "rawCaption": "ESPUMANTE SAN MARTIN MOSCATEL E ROSE 660ML. ESPUMANTE SAN MARTIN MOSCATEL E ROSE 660ML. Por Unidade. Expira em 7 dias. R$ 17,90",
       "mediaType": "jfif",
       "parsedListing": {
         "productNames": [
@@ -724,9 +694,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/979/220/thumb/discount_image_0b0499b0ab5b4e40.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "LEITE NINHO INTEGRAL 1L",
-      "rawCaption": "LEITE NINHO INTEGRAL 1L. LEITE NINHO INTEGRAL 1L. Por Unidade. Expira em 14 dias. R$ 5,99",
+      "rawCaption": "LEITE NINHO INTEGRAL 1L. LEITE NINHO INTEGRAL 1L. Por Unidade. Expira em 13 dias. R$ 5,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -747,9 +717,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/824/568/thumb/discount_image_bb773b2c5d291f34.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "CERVEJA BELLA VISTA PILSEN 473ML",
-      "rawCaption": "CERVEJA BELLA VISTA PILSEN 473ML. CERVEJA BELLA VISTA PILSEN 473ML. Por Unidade. Expira amanhã. R$ 2,99",
+      "rawCaption": "CERVEJA BELLA VISTA PILSEN 473ML. CERVEJA BELLA VISTA PILSEN 473ML. Por Unidade. Expira Hoje. R$ 2,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -770,9 +740,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/637/939/thumb/discount_image_58ea2ee2aacb60f1.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ÁGUA DA PEDRA DE 5 LITROS",
-      "rawCaption": "ÁGUA DA PEDRA DE 5 LITROS. ÁGUA DA PEDRA DE 5 LITROS. Por Unidade. Expira amanhã. R$ 5,99",
+      "rawCaption": "ÁGUA DA PEDRA DE 5 LITROS. ÁGUA DA PEDRA DE 5 LITROS. Por Unidade. Expira Hoje. R$ 5,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -793,9 +763,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/637/947/thumb/discount_image_61558634fc4c3bfd.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ÁGUA DA PEDRA COM GÁS DE 2 LITROS",
-      "rawCaption": "ÁGUA DA PEDRA COM GÁS DE 2 LITROS. ÁGUA DA PEDRA COM GÁS DE 2 LITROS. Por Unidade. Expira amanhã. R$ 3,99",
+      "rawCaption": "ÁGUA DA PEDRA COM GÁS DE 2 LITROS. ÁGUA DA PEDRA COM GÁS DE 2 LITROS. Por Unidade. Expira Hoje. R$ 3,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -816,9 +786,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/637/943/thumb/discount_image_11015231731ee17c.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ÁGUA DA PEDRA DE 1,5 LITROS",
-      "rawCaption": "ÁGUA DA PEDRA DE 1,5 LITROS. ÁGUA DA PEDRA DE 1,5 LITROS. Por Unidade. Expira amanhã. R$ 2,99",
+      "rawCaption": "ÁGUA DA PEDRA DE 1,5 LITROS. ÁGUA DA PEDRA DE 1,5 LITROS. Por Unidade. Expira Hoje. R$ 2,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -839,9 +809,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/722/811/thumb/RackMultipart20260417-14227-1nmb0m2.jfif",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "SUCO FRUKITO DE 2 LITROS",
-      "rawCaption": "SUCO FRUKITO DE 2 LITROS. SUCO FRUKITO DE 2 LITROS. Por Unidade. Expira amanhã. R$ 4,99",
+      "rawCaption": "SUCO FRUKITO DE 2 LITROS. SUCO FRUKITO DE 2 LITROS. Por Unidade. Expira Hoje. R$ 4,99",
       "mediaType": "jfif",
       "parsedListing": {
         "productNames": [
@@ -862,9 +832,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/554/489/thumb/RackMultipart20250828-51531-1aih3e9.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "REFRIGERANTE FRUKI GUARANÁ DE 3 LITROS",
-      "rawCaption": "REFRIGERANTE FRUKI GUARANÁ DE 3 LITROS. REFRIGERANTE FRUKI GUARANÁ DE 3 LITROS. Por Unidade. Expira amanhã. R$ 6,99",
+      "rawCaption": "REFRIGERANTE FRUKI GUARANÁ DE 3 LITROS. REFRIGERANTE FRUKI GUARANÁ DE 3 LITROS. Por Unidade. Expira Hoje. R$ 6,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -885,9 +855,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/853/773/thumb/RackMultipart20260626-48604-1sgldh3.jpg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "WAFER RANCHEIRO 78G",
-      "rawCaption": "WAFER RANCHEIRO 78G. WAFER RANCHEIRO 78G. Por Unidade. Expira amanhã. R$ 1,59",
+      "rawCaption": "WAFER RANCHEIRO 78G. WAFER RANCHEIRO 78G. Por Unidade. Expira Hoje. R$ 1,59",
       "mediaType": "jpg",
       "parsedListing": {
         "productNames": [
@@ -908,9 +878,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/717/685/thumb/discount_image_36b9aa68857f1ec5.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "MARGARINA DORIANA COM SAL DE 500GR",
-      "rawCaption": "MARGARINA DORIANA COM SAL DE 500GR. MARGARINA DORIANA COM SAL DE 500GR. Por Unidade. Expira amanhã. R$ 6,99",
+      "rawCaption": "MARGARINA DORIANA COM SAL DE 500GR. MARGARINA DORIANA COM SAL DE 500GR. Por Unidade. Expira Hoje. R$ 6,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -931,9 +901,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/079/674/thumb/RackMultipart20260220-1741-fp7r2t.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "MASSA DE PASTEL SCATOLIN DL E DG 500G",
-      "rawCaption": "MASSA DE PASTEL SCATOLIN DL E DG 500G. MASSA DE PASTEL SCATOLIN DL E DG 500G. Por Unidade. Expira amanhã. R$ 5,99",
+      "rawCaption": "MASSA DE PASTEL SCATOLIN DL E DG 500G. MASSA DE PASTEL SCATOLIN DL E DG 500G. Por Unidade. Expira Hoje. R$ 5,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -954,9 +924,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/490/372/thumb/discount_image_d972de86ede2d1ba.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "NATA SANTA CLARA DE 300GR",
-      "rawCaption": "NATA SANTA CLARA DE 300GR. NATA SANTA CLARA DE 300GR. Por Unidade. Expira amanhã. R$ 6,99",
+      "rawCaption": "NATA SANTA CLARA DE 300GR. NATA SANTA CLARA DE 300GR. Por Unidade. Expira Hoje. R$ 6,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -977,9 +947,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/983/391/thumb/RackMultipart20261201-5962-1qvdvs4.jfif",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "SALSICHA NOBRE KG",
-      "rawCaption": "SALSICHA NOBRE KG. SALSICHA NOBRE KG. Por Quilograma. Expira amanhã. R$ 7,99",
+      "rawCaption": "SALSICHA NOBRE KG. SALSICHA NOBRE KG. Por Quilograma. Expira Hoje. R$ 7,99",
       "mediaType": "jfif",
       "parsedListing": {
         "productNames": [
@@ -1000,9 +970,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/001/963/261/thumb/open-uri20241011-23517-1pm2qz5.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "FEIJAO FRITZ & FRIDA 1KG",
-      "rawCaption": "FEIJAO FRITZ & FRIDA 1KG. FEIJAO FRITZ & FRIDA 1KG. Por Unidade. Expira amanhã. R$ 6,99",
+      "rawCaption": "FEIJAO FRITZ & FRIDA 1KG. FEIJAO FRITZ & FRIDA 1KG. Por Unidade. Expira Hoje. R$ 6,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1023,9 +993,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/025/949/thumb/discount_image_d7e1609f4b99bb7b.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "BISCOITO BOLACHÃO ZEZÉ 400G",
-      "rawCaption": "BISCOITO BOLACHÃO ZEZÉ 400G. BISCOITO BOLACHÃO ZEZÉ 400G. Por Unidade. Expira amanhã. R$ 5,99",
+      "rawCaption": "BISCOITO BOLACHÃO ZEZÉ 400G. BISCOITO BOLACHÃO ZEZÉ 400G. Por Unidade. Expira Hoje. R$ 5,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -1046,9 +1016,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/983/387/thumb/RackMultipart20261201-5962-ssgyj8.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "MASSAS ISABELA 500G",
-      "rawCaption": "MASSAS ISABELA 500G. MASSAS ISABELA 500G. Por Unidade. Expira amanhã. R$ 3,49",
+      "rawCaption": "MASSAS ISABELA 500G. MASSAS ISABELA 500G. Por Unidade. Expira Hoje. R$ 3,49",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -1069,9 +1039,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/951/291/thumb/discount_image_473e14996feccf14.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ABSORVENTE NATURALMENTE COM ABAS C/16UN",
-      "rawCaption": "ABSORVENTE NATURALMENTE COM ABAS C/16UN. ABSORVENTE NATURALMENTE COM ABAS C/16UN. Por Unidade. Expira amanhã. R$ 4,99",
+      "rawCaption": "ABSORVENTE NATURALMENTE COM ABAS C/16UN. ABSORVENTE NATURALMENTE COM ABAS C/16UN. Por Unidade. Expira Hoje. R$ 4,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1092,9 +1062,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/972/thumb/RackMultipart20261130-62779-1v77h3w.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "AMACIANTE CONCENTRADO YPÊ 1L",
-      "rawCaption": "AMACIANTE CONCENTRADO YPÊ 1L. AMACIANTE CONCENTRADO YPÊ 1L. Por Unidade. Expira amanhã. R$ 13,99",
+      "rawCaption": "AMACIANTE CONCENTRADO YPÊ 1L. AMACIANTE CONCENTRADO YPÊ 1L. Por Unidade. Expira Hoje. R$ 13,99",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -1115,9 +1085,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/908/490/thumb/discount_image_d887a9c539f9a13c.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "BOMBOM LACTA FAVORITOS 131,4G",
-      "rawCaption": "BOMBOM LACTA FAVORITOS 131,4G. BOMBOM LACTA FAVORITOS 131,4G. Por Unidade. Expira amanhã. R$ 7,99",
+      "rawCaption": "BOMBOM LACTA FAVORITOS 131,4G. BOMBOM LACTA FAVORITOS 131,4G. Por Unidade. Expira Hoje. R$ 7,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1138,9 +1108,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/679/304/thumb/discount_image_f1b6762d3f549b54.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "CAIXA DE BOMBOM LACTA SONHO DE VALSA E OURO BRANCO 220GR",
-      "rawCaption": "CAIXA DE BOMBOM LACTA SONHO DE VALSA E OURO BRANCO 220GR. CAIXA DE BOMBOM LACTA SONHO DE VALSA E OURO BRANCO 220GR. Por Unidade. Expira amanhã. R$ 12,99",
+      "rawCaption": "CAIXA DE BOMBOM LACTA SONHO DE VALSA E OURO BRANCO 220GR. CAIXA DE BOMBOM LACTA SONHO DE VALSA E OURO BRANCO 220GR. Por Unidade. Expira Hoje. R$ 12,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1161,9 +1131,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/965/thumb/RackMultipart20261130-60782-gcun52.jfif",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "CREME DE PENTEAR SEDA 300G",
-      "rawCaption": "CREME DE PENTEAR SEDA 300G. CREME DE PENTEAR SEDA 300G. Por Unidade. Expira amanhã. R$ 8,99",
+      "rawCaption": "CREME DE PENTEAR SEDA 300G. CREME DE PENTEAR SEDA 300G. Por Unidade. Expira Hoje. R$ 8,99",
       "mediaType": "jfif",
       "parsedListing": {
         "productNames": [
@@ -1184,9 +1154,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/016/375/thumb/RackMultipart20261130-62779-1ewidy.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "DESINFETANTE BRILHA SUL 5L",
-      "rawCaption": "DESINFETANTE BRILHA SUL 5L. DESINFETANTE BRILHA SUL 5L. Por Unidade. Expira amanhã. R$ 12,99",
+      "rawCaption": "DESINFETANTE BRILHA SUL 5L. DESINFETANTE BRILHA SUL 5L. Por Unidade. Expira Hoje. R$ 12,99",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -1207,9 +1177,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/612/421/thumb/RackMultipart20251020-40948-jjfg86.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "DESODORANTE NÍVEA AEROSOL DE 150ml",
-      "rawCaption": "DESODORANTE NÍVEA AEROSOL DE 150ml. DESODORANTE NÍVEA AEROSOL DE 150ml. Por Unidade. Expira amanhã. R$ 13,99",
+      "rawCaption": "DESODORANTE NÍVEA AEROSOL DE 150ml. DESODORANTE NÍVEA AEROSOL DE 150ml. Por Unidade. Expira Hoje. R$ 13,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1230,9 +1200,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/818/778/thumb/discount_image_ebaa060ace09ecf1.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ESCOVA DENTAL KIT FAMÍLIA C/2 UN CONDOR",
-      "rawCaption": "ESCOVA DENTAL KIT FAMÍLIA C/2 UN CONDOR. ESCOVA DENTAL KIT FAMÍLIA C/2 UN CONDOR. Por Unidade. Expira amanhã. R$ 2,99",
+      "rawCaption": "ESCOVA DENTAL KIT FAMÍLIA C/2 UN CONDOR. ESCOVA DENTAL KIT FAMÍLIA C/2 UN CONDOR. Por Unidade. Expira Hoje. R$ 2,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -1253,9 +1223,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/968/thumb/RackMultipart20261130-61457-1rctu1.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "FRALDA BABY SEC",
-      "rawCaption": "FRALDA BABY SEC . FRALDA BABY SEC . Por Unidade. Expira amanhã. R$ 16,99",
+      "rawCaption": "FRALDA BABY SEC . FRALDA BABY SEC . Por Unidade. Expira Hoje. R$ 16,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -1276,9 +1246,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/964/thumb/RackMultipart20261130-60782-csq9tl.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "KIT SHAMPOO E CONDICIONADOR MONANGE",
-      "rawCaption": "KIT SHAMPOO E CONDICIONADOR MONANGE . KIT SHAMPOO E CONDICIONADOR MONANGE . Por Unidade. Expira amanhã. R$ 13,99",
+      "rawCaption": "KIT SHAMPOO E CONDICIONADOR MONANGE . KIT SHAMPOO E CONDICIONADOR MONANGE . Por Unidade. Expira Hoje. R$ 13,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -1299,9 +1269,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/222/319/thumb/discount_image_5d33f72e708478d3.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "LAVA LOUÇAS YPÊ 500ML",
-      "rawCaption": "LAVA LOUÇAS YPÊ 500ML. LAVA LOUÇAS YPÊ 500ML. Por Unidade. Expira amanhã. R$ 2,49",
+      "rawCaption": "LAVA LOUÇAS YPÊ 500ML. LAVA LOUÇAS YPÊ 500ML. Por Unidade. Expira Hoje. R$ 2,49",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1322,9 +1292,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/966/thumb/discount_image_d1bb64aade57ac6b.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "LENÇO UMEDECIDO PATOTINHA C/100UN",
-      "rawCaption": "LENÇO UMEDECIDO PATOTINHA C/100UN. LENÇO UMEDECIDO PATOTINHA C/100UN. Por Unidade. Expira amanhã. R$ 6,49",
+      "rawCaption": "LENÇO UMEDECIDO PATOTINHA C/100UN. LENÇO UMEDECIDO PATOTINHA C/100UN. Por Unidade. Expira Hoje. R$ 6,49",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1345,9 +1315,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/971/thumb/RackMultipart20261130-63960-g170ed.jfif",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "LIMPADOR PERFUMADO SAIF 120ML",
-      "rawCaption": "LIMPADOR PERFUMADO SAIF 120ML. LIMPADOR PERFUMADO SAIF 120ML. Por Unidade. Expira amanhã. R$ 8,99",
+      "rawCaption": "LIMPADOR PERFUMADO SAIF 120ML. LIMPADOR PERFUMADO SAIF 120ML. Por Unidade. Expira Hoje. R$ 8,99",
       "mediaType": "jfif",
       "parsedListing": {
         "productNames": [
@@ -1368,9 +1338,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/001/164/thumb/open-uri20241011-19508-1iiut1v.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "PAPEL HIGIÊNICO PERSONAL C/12 ROLOS DE 20M",
-      "rawCaption": "PAPEL HIGIÊNICO PERSONAL C/12 ROLOS DE 20M . PAPEL HIGIÊNICO PERSONAL C/12 ROLOS DE 20M . Por Unidade. Expira amanhã. R$ 10,99",
+      "rawCaption": "PAPEL HIGIÊNICO PERSONAL C/12 ROLOS DE 20M . PAPEL HIGIÊNICO PERSONAL C/12 ROLOS DE 20M . Por Unidade. Expira Hoje. R$ 10,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1391,9 +1361,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/004/032/thumb/RackMultipart20261130-62058-hbk0we.jfif",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "SABÃO EM PÓ SURF 800G",
-      "rawCaption": "SABÃO EM PÓ SURF 800G. SABÃO EM PÓ SURF 800G. Por Unidade. Expira amanhã. R$ 6,99",
+      "rawCaption": "SABÃO EM PÓ SURF 800G. SABÃO EM PÓ SURF 800G. Por Unidade. Expira Hoje. R$ 6,99",
       "mediaType": "jfif",
       "parsedListing": {
         "productNames": [
@@ -1414,9 +1384,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/963/thumb/RackMultipart20261130-59858-pzl012.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "SABONETE EM BARRA LUX 125G",
-      "rawCaption": "SABONETE EM BARRA LUX 125G. SABONETE EM BARRA LUX 125G. Por Unidade. Expira amanhã. R$ 3,49",
+      "rawCaption": "SABONETE EM BARRA LUX 125G. SABONETE EM BARRA LUX 125G. Por Unidade. Expira Hoje. R$ 3,49",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -1437,9 +1407,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/818/771/thumb/discount_image_2ecb3a5b6d794982.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "SABONETE NIVEA CREME CARE 90G",
-      "rawCaption": "SABONETE NIVEA CREME CARE 90G. SABONETE NIVEA CREME CARE 90G. Por Unidade. Expira amanhã. R$ 3,49",
+      "rawCaption": "SABONETE NIVEA CREME CARE 90G. SABONETE NIVEA CREME CARE 90G. Por Unidade. Expira Hoje. R$ 3,49",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -1460,9 +1430,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/967/thumb/RackMultipart20261130-61457-dp8dp0.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "SHAMPOO DOVE 200ML",
-      "rawCaption": "SHAMPOO DOVE 200ML. SHAMPOO DOVE 200ML. Por Unidade. Expira amanhã. R$ 8,79",
+      "rawCaption": "SHAMPOO DOVE 200ML. SHAMPOO DOVE 200ML. Por Unidade. Expira Hoje. R$ 8,79",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -1483,9 +1453,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/975/thumb/RackMultipart20261130-63960-ajygao.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "SORVETE SORVEPOP 1,5L",
-      "rawCaption": "SORVETE SORVEPOP 1,5L. SORVETE SORVEPOP 1,5L. Por Unidade. Expira amanhã. R$ 19,99",
+      "rawCaption": "SORVETE SORVEPOP 1,5L. SORVETE SORVEPOP 1,5L. Por Unidade. Expira Hoje. R$ 19,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -1506,9 +1476,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/982/969/thumb/RackMultipart20261130-62058-12f3cc3.jpg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "VASSOURA CONDOR LIMPA PISO",
-      "rawCaption": "VASSOURA CONDOR LIMPA PISO. VASSOURA CONDOR LIMPA PISO. Por Unidade. Expira amanhã. R$ 7,99",
+      "rawCaption": "VASSOURA CONDOR LIMPA PISO. VASSOURA CONDOR LIMPA PISO. Por Unidade. Expira Hoje. R$ 7,99",
       "mediaType": "jpg",
       "parsedListing": {
         "productNames": [
@@ -1529,9 +1499,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/981/565/thumb/discount_image_ecc61c395440e117.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "LINGUIÇA TOSCANA FRIGOLDEN KG",
-      "rawCaption": "LINGUIÇA TOSCANA FRIGOLDEN KG. LINGUIÇA TOSCANA FRIGOLDEN KG. Por Quilograma. Expira amanhã. R$ 14,99",
+      "rawCaption": "LINGUIÇA TOSCANA FRIGOLDEN KG. LINGUIÇA TOSCANA FRIGOLDEN KG. Por Quilograma. Expira Hoje. R$ 14,99",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -1552,9 +1522,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/980/936/thumb/RackMultipart20261127-64371-3h5a2c.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "BATATA PRÉ FRITA SANTANA 2KG",
-      "rawCaption": "BATATA PRÉ FRITA SANTANA 2KG. BATATA PRÉ FRITA SANTANA 2KG. Por Unidade. Expira amanhã. R$ 17,99",
+      "rawCaption": "BATATA PRÉ FRITA SANTANA 2KG. BATATA PRÉ FRITA SANTANA 2KG. Por Unidade. Expira Hoje. R$ 17,99",
       "mediaType": "png",
       "parsedListing": {
         "productNames": [
@@ -1571,36 +1541,13 @@
       }
     },
     {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2620648",
-      "supermarket": "Mercado Prado",
-      "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
-      "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/908/736/thumb/RackMultipart20261112-25307-sk65s9.png",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
-      "rawTitle": "PALETA SUÍNA KG",
-      "rawCaption": "PALETA SUÍNA KG. PALETA SUÍNA KG. Por Quilograma. Expira amanhã. R$ 8,99",
-      "mediaType": "png",
-      "parsedListing": {
-        "productNames": [
-          "PALETA SUÍNA KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-08T02:59:59.000Z"
-      },
-      "structuredOffer": {
-        "regularPrice": 10.99,
-        "dealPrice": 8.99,
-        "unitText": "Por Quilograma"
-      }
-    },
-    {
       "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2577375",
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/878/490/thumb/discount_image_b5aa8332a4056e6a.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "POTE DE PAÇOQUINHA DA'COLONIA 560G",
-      "rawCaption": "POTE DE PAÇOQUINHA DA'COLONIA 560G. POTE DE PAÇOQUINHA DA'COLONIA 560G. Por Unidade. Expira amanhã. R$ 10,99",
+      "rawCaption": "POTE DE PAÇOQUINHA DA'COLONIA 560G. POTE DE PAÇOQUINHA DA'COLONIA 560G. Por Unidade. Expira Hoje. R$ 10,99",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1621,9 +1568,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/979/418/thumb/RackMultipart20261126-59836-1dphhpi.jfif",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "CREME DENTAL CLOSE UP TRIPLA PROTEÇÃO 70G",
-      "rawCaption": "CREME DENTAL CLOSE UP TRIPLA PROTEÇÃO 70G. CREME DENTAL CLOSE UP TRIPLA PROTEÇÃO 70G. Por Unidade. Expira amanhã. R$ 2,89",
+      "rawCaption": "CREME DENTAL CLOSE UP TRIPLA PROTEÇÃO 70G. CREME DENTAL CLOSE UP TRIPLA PROTEÇÃO 70G. Por Unidade. Expira Hoje. R$ 2,89",
       "mediaType": "jfif",
       "parsedListing": {
         "productNames": [
@@ -1644,9 +1591,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/978/240/thumb/discount_image_a0fe9b56c18f225d.webp",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "BISCOITO SALGADO CREAM CRACKER GIRASSOL 250G",
-      "rawCaption": "BISCOITO SALGADO CREAM CRACKER GIRASSOL 250G. BISCOITO SALGADO CREAM CRACKER GIRASSOL 250G. Por Unidade. Expira em 22 dias. R$ 2,99",
+      "rawCaption": "BISCOITO SALGADO CREAM CRACKER GIRASSOL 250G. BISCOITO SALGADO CREAM CRACKER GIRASSOL 250G. Por Unidade. Expira em 21 dias. R$ 2,99",
       "mediaType": "webp",
       "parsedListing": {
         "productNames": [
@@ -1667,9 +1614,9 @@
       "supermarket": "Mercado Prado",
       "sourceUrl": "https://clubeamigosdoprado.crescevendas.com/",
       "imageUrl": "https://www.crescevendas.com/system/discount_images/files/002/948/432/thumb/discount_image_6fd052be31dda416.jpeg",
-      "discoveredAt": "2026-12-07T01:53:14.918Z",
+      "discoveredAt": "2026-12-07T21:58:34.206Z",
       "rawTitle": "ENERGÉTICO BALY TADALA 2L",
-      "rawCaption": "ENERGÉTICO BALY TADALA 2L. ENERGÉTICO BALY TADALA 2L. Por Unidade. Expira em 4 dias. R$ 6,49",
+      "rawCaption": "ENERGÉTICO BALY TADALA 2L. ENERGÉTICO BALY TADALA 2L. Por Unidade. Expira em 3 dias. R$ 6,49",
       "mediaType": "jpeg",
       "parsedListing": {
         "productNames": [
@@ -1684,89 +1631,7 @@
         "dealPrice": 6.49,
         "unitText": "Por Unidade"
       }
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-936197264-1644233554408980-8197689481112767272-n-jpg",
-      "supermarket": "Grupo Roxo",
-      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
-      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/936197264_1644233554408980_8197689481112767272_n.jpg",
-      "discoveredAt": "2026-12-05T02:27:36.705Z",
-      "rawTitle": "E tem mais OFERTA NO ROXO💜",
-      "rawCaption": "E tem mais OFERTA NO ROXO💜",
-      "mediaType": "carousel_album"
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933500929-1644232687742400-988354862556706239-n-jpg",
-      "supermarket": "Grupo Roxo",
-      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
-      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933500929_1644232687742400_988354862556706239_n.jpg",
-      "discoveredAt": "2026-12-05T02:27:36.705Z",
-      "rawTitle": "E tem mais Oferta no ROXO💜",
-      "rawCaption": "E tem mais Oferta no ROXO💜",
-      "mediaType": "carousel_album"
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933424265-1643234094508926-5159103413144232077-n-jpg",
-      "supermarket": "Grupo Roxo",
-      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
-      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933424265_1643234094508926_5159103413144232077_n.jpg",
-      "discoveredAt": "2026-12-05T02:27:36.705Z",
-      "rawTitle": "Ofertas do Final de Semana ROXO💜💜💜",
-      "rawCaption": "Ofertas do Final de Semana ROXO💜💜💜",
-      "mediaType": "carousel_album"
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-932974878-1643233204509015-124891935972181983-n-jpg",
-      "supermarket": "Grupo Roxo",
-      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
-      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/932974878_1643233204509015_124891935972181983_n.jpg",
-      "discoveredAt": "2026-12-05T02:27:36.705Z",
-      "rawTitle": "Ofertas do Final de Semana ROXO💜💜💜",
-      "rawCaption": "Ofertas do Final de Semana ROXO💜💜💜",
-      "mediaType": "carousel_album"
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-935921396-1643232101175792-4161753479740952469-n-jpg",
-      "supermarket": "Grupo Roxo",
-      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
-      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/935921396_1643232101175792_4161753479740952469_n.jpg",
-      "discoveredAt": "2026-12-05T02:27:36.705Z",
-      "rawTitle": "Ofertas do Final de Semana ROXO💜💜💜",
-      "rawCaption": "Ofertas do Final de Semana ROXO💜💜💜",
-      "mediaType": "carousel_album"
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-938694864-1643231127842556-5180033447001407443-n-jpg",
-      "supermarket": "Grupo Roxo",
-      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
-      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/938694864_1643231127842556_5180033447001407443_n.jpg",
-      "discoveredAt": "2026-12-05T02:27:36.705Z",
-      "rawTitle": "Ofertas do Final de Semana ROXO💜💜💜",
-      "rawCaption": "Ofertas do Final de Semana ROXO💜💜💜",
-      "mediaType": "carousel_album"
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933123496-1643229957842673-6237002292545117536-n-jpg",
-      "supermarket": "Grupo Roxo",
-      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
-      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933123496_1643229957842673_6237002292545117536_n.jpg",
-      "discoveredAt": "2026-12-05T02:27:36.705Z",
-      "rawTitle": "Ofertas do Final de Semana ROXO💜💜💜",
-      "rawCaption": "Ofertas do Final de Semana ROXO💜💜💜",
-      "mediaType": "carousel_album"
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-933120287-1643228417842827-8081630773537134648-n-jpg",
-      "supermarket": "Grupo Roxo",
-      "sourceUrl": "https://www.gruporoxo.com.br/promocoes/",
-      "imageUrl": "https://www.gruporoxo.com.br/wp-content/uploads/2018/12/933120287_1643228417842827_8081630773537134648_n.jpg",
-      "discoveredAt": "2026-12-05T02:27:36.705Z",
-      "rawTitle": "Ofertas do Final de Semana ROXO💜💜💜",
-      "rawCaption": "Ofertas do Final de Semana ROXO💜💜💜",
-      "mediaType": "carousel_album"
     }
   ],
-  "skipped": [
-    "Reused previous candidates for: Grupo Roxo."
-  ]
+  "skipped": []
 }
