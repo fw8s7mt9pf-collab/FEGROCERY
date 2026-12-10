@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:31:46.079Z",
+  "generatedAt": "2026-12-10T05:04:18.923Z",
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-952361677-1873224810528455-9155573927485467195-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-934775832-1650136517152017-8401503800641303979-n-1-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -12,7 +12,6 @@
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-horti-3-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-horti-4-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2317308: Categoria inferida com baixa confianca.",
-    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2715931: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2729616: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2699962: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2707249: Categoria inferida com baixa confianca.",
@@ -115,46 +114,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-15T02:59:59.000Z"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2316543",
-      "markdownEvidence": [],
-      "blockEvidence": [],
-      "parsedListing": {
-        "productNames": [
-          "ÁGUA FLUA COM GÁS DE 500ML"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-10T02:59:59.000Z"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2323160",
-      "markdownEvidence": [],
-      "blockEvidence": [],
-      "parsedListing": {
-        "productNames": [
-          "LOMBO SUÍNO SEM PELE AURORA KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-10T02:59:59.000Z"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2715931",
-      "markdownEvidence": [],
-      "blockEvidence": [],
-      "parsedListing": {
-        "productNames": [
-          "LEITE NINHO INTEGRAL 1L"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-10T02:59:59.000Z"
+        "validUntil": "2026-12-16T02:59:59.000Z"
       }
     },
     {
@@ -167,7 +127,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -180,7 +140,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -193,7 +153,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -206,7 +166,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -219,7 +179,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -232,7 +192,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -245,7 +205,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -258,7 +218,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -271,7 +231,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -284,7 +244,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -297,7 +257,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -310,7 +270,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -323,7 +283,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -336,7 +296,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -349,7 +309,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -362,7 +322,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -375,7 +335,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -388,7 +348,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -401,7 +361,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -414,7 +374,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -427,7 +387,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -440,7 +400,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -453,7 +413,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -466,7 +426,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -479,7 +439,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -492,7 +452,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -505,7 +465,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -518,7 +478,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -531,7 +491,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -544,7 +504,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -557,7 +517,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -570,7 +530,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -583,7 +543,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -596,7 +556,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -609,7 +569,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -622,7 +582,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -635,7 +595,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -648,7 +608,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -661,7 +621,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-14T02:59:59.000Z"
+        "validUntil": "2026-12-15T02:59:59.000Z"
       }
     },
     {
@@ -856,7 +816,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2027-01-01T02:59:59.000Z"
+        "validUntil": "2027-01-02T02:59:59.000Z"
       }
     },
     {
@@ -882,7 +842,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-15T02:59:59.000Z"
+        "validUntil": "2026-12-16T02:59:59.000Z"
       }
     },
     {
@@ -895,7 +855,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-29T02:59:59.000Z"
+        "validUntil": "2026-12-30T02:59:59.000Z"
       }
     },
     {
