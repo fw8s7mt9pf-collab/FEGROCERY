@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T07:09:06.501Z",
-  "sourceGeneratedAt": "2026-12-11T07:09:00.343Z",
+  "generatedAt": "2026-12-11T10:16:59.658Z",
+  "sourceGeneratedAt": "2026-12-11T10:16:55.892Z",
   "sourceCandidateCount": 134,
   "sourceSkippedCount": 0,
   "sourceSkipped": [],
@@ -108,7 +108,7 @@
     "skipped": 115,
     "errors": [
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-952361677-1873224810528455-9155573927485467195-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-      "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-934775832-1650136517152017-8401503800641303979-n-1-jpg: Mistral OCR returned 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+      "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-934775832-1650136517152017-8401503800641303979-n-1-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-931934208-1650272527138416-2289742193845500664-n-1-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-935396185-1650135633818772-779827862545536309-n-2-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-938936924-1649013767264292-5112582417969550091-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
