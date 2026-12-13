@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T00:16:25.256Z",
-  "sourceGeneratedAt": "2026-12-13T00:16:21.073Z",
-  "sourceCandidateCount": 159,
+  "generatedAt": "2026-12-13T05:38:18.522Z",
+  "sourceGeneratedAt": "2026-12-13T05:38:13.972Z",
+  "sourceCandidateCount": 158,
   "sourceSkippedCount": 0,
   "sourceSkipped": [],
-  "publicDealCount": 159,
+  "publicDealCount": 158,
   "expiredDealCount": 0,
-  "warningCount": 111,
+  "warningCount": 110,
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-958151659-1186075847251180-8273599795947099181-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-936538292-1652470370251965-3021252802657237651-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -49,7 +49,6 @@
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1998406: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2733157: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1613617: Categoria inferida com baixa confianca.",
-    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1620619: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2731381: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2317271: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2500129: Categoria inferida com baixa confianca.",
@@ -126,7 +125,7 @@
     "attempted": 19,
     "succeeded": 0,
     "failed": 19,
-    "skipped": 140,
+    "skipped": 139,
     "errors": [
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-958151659-1186075847251180-8273599795947099181-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-936538292-1652470370251965-3021252802657237651-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
@@ -155,7 +154,7 @@
     "attempted": 0,
     "succeeded": 0,
     "failed": 0,
-    "skipped": 159,
+    "skipped": 158,
     "errors": []
   }
 }
