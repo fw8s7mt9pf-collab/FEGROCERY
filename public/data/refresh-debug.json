@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T18:57:32.510Z",
-  "sourceGeneratedAt": "2026-12-18T18:57:27.206Z",
-  "sourceCandidateCount": 75,
+  "generatedAt": "2026-12-18T23:43:49.159Z",
+  "sourceGeneratedAt": "2026-12-18T23:43:45.408Z",
+  "sourceCandidateCount": 76,
   "sourceSkippedCount": 0,
   "sourceSkipped": [],
-  "publicDealCount": 75,
+  "publicDealCount": 76,
   "expiredDealCount": 0,
-  "warningCount": 57,
+  "warningCount": 58,
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467920-1660330486132620-183910195971058095-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467777-1660329596132709-4277448025123385385-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -30,6 +30,7 @@
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-4-3-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-3-2-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-card-acougue-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
+    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2318689: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2388201: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2741627: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2214304: Categoria inferida com baixa confianca.",
@@ -72,7 +73,7 @@
     "attempted": 23,
     "succeeded": 0,
     "failed": 23,
-    "skipped": 52,
+    "skipped": 53,
     "errors": [
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467920-1660330486132620-183910195971058095-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467777-1660329596132709-4277448025123385385-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
@@ -105,7 +106,7 @@
     "attempted": 0,
     "succeeded": 0,
     "failed": 0,
-    "skipped": 75,
+    "skipped": 76,
     "errors": []
   }
 }
