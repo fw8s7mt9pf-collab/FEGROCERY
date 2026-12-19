@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-18T23:43:49.159Z",
+  "generatedAt": "2026-12-19T14:22:31.495Z",
   "warnings": [
+    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-962920434-1660334112798924-3263830513208578653-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
+    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-958218140-1970704577235395-1199502629026356609-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
+    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467989-1660333182799017-8054783898440041160-n-1-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
+    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961680996-1660332446132424-1454964475232977250-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
+    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-963111977-1660331526132516-6852464502395661709-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467920-1660330486132620-183910195971058095-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467777-1660329596132709-4277448025123385385-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467687-1660328799466122-7215634350274687868-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
-    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-939121972-1660327989466203-7264230235302615868-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
-    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-962526791-1660327232799612-4639741638086461700-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
-    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-937844528-1659268052905530-8141145553363443340-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
-    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467631-1659267286238940-6371667223148354085-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-998-1-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-998-3-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-998-4-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -62,6 +63,31 @@
   ],
   "ocrDateDiagnostics": [
     {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-962920434-1660334112798924-3263830513208578653-n-jpg",
+      "markdownEvidence": [],
+      "blockEvidence": []
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-958218140-1970704577235395-1199502629026356609-n-jpg",
+      "markdownEvidence": [],
+      "blockEvidence": []
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467989-1660333182799017-8054783898440041160-n-1-jpg",
+      "markdownEvidence": [],
+      "blockEvidence": []
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961680996-1660332446132424-1454964475232977250-n-jpg",
+      "markdownEvidence": [],
+      "blockEvidence": []
+    },
+    {
+      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-963111977-1660331526132516-6852464502395661709-n-jpg",
+      "markdownEvidence": [],
+      "blockEvidence": []
+    },
+    {
       "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467920-1660330486132620-183910195971058095-n-jpg",
       "markdownEvidence": [],
       "blockEvidence": []
@@ -73,31 +99,6 @@
     },
     {
       "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467687-1660328799466122-7215634350274687868-n-jpg",
-      "markdownEvidence": [],
-      "blockEvidence": []
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-939121972-1660327989466203-7264230235302615868-n-jpg",
-      "markdownEvidence": [],
-      "blockEvidence": []
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-962526791-1660327232799612-4639741638086461700-n-jpg",
-      "markdownEvidence": [],
-      "blockEvidence": []
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-937844528-1659268052905530-8141145553363443340-n-jpg",
-      "markdownEvidence": [],
-      "blockEvidence": []
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-961467631-1659267286238940-6371667223148354085-n-jpg",
-      "markdownEvidence": [],
-      "blockEvidence": []
-    },
-    {
-      "id": "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-956579236-18136850239814039-3672325132398097362-n-jpg",
       "markdownEvidence": [],
       "blockEvidence": []
     },
@@ -186,7 +187,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2027-01-01T02:59:59.000Z"
+        "validUntil": "2027-01-02T02:59:59.000Z"
       }
     },
     {
@@ -199,7 +200,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2027-01-01T02:59:59.000Z"
+        "validUntil": "2027-01-02T02:59:59.000Z"
       }
     },
     {
@@ -212,7 +213,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -225,7 +226,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2027-01-10T02:59:59.000Z"
+        "validUntil": "2027-01-11T02:59:59.000Z"
       }
     },
     {
@@ -238,7 +239,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -251,7 +252,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -264,7 +265,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -277,7 +278,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -290,7 +291,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -303,7 +304,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -316,7 +317,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -329,7 +330,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -342,7 +343,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -355,7 +356,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -368,7 +369,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -381,7 +382,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -394,7 +395,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -407,7 +408,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -420,7 +421,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -433,7 +434,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -446,7 +447,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -459,7 +460,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -472,7 +473,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -485,7 +486,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -498,7 +499,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -511,7 +512,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -524,7 +525,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -537,7 +538,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -550,7 +551,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -563,7 +564,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -576,7 +577,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -589,7 +590,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -602,7 +603,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -615,7 +616,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -628,7 +629,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -641,7 +642,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -654,7 +655,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -667,7 +668,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -680,7 +681,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -693,7 +694,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -706,7 +707,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -719,7 +720,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -732,7 +733,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -745,7 +746,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -758,7 +759,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -771,7 +772,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -784,7 +785,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -797,7 +798,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -810,7 +811,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -823,7 +824,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-22T02:59:59.000Z"
+        "validUntil": "2026-12-23T02:59:59.000Z"
       }
     },
     {
@@ -836,7 +837,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2027-01-01T02:59:59.000Z"
+        "validUntil": "2027-01-02T02:59:59.000Z"
       }
     },
     {
@@ -849,7 +850,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2027-01-01T02:59:59.000Z"
+        "validUntil": "2027-01-02T02:59:59.000Z"
       }
     },
     {
@@ -862,7 +863,7 @@
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-29T02:59:59.000Z"
+        "validUntil": "2026-12-30T02:59:59.000Z"
       }
     }
   ]
