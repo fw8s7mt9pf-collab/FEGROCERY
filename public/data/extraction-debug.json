@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:53:33.932Z",
+  "generatedAt": "2026-12-26T23:41:50.324Z",
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-975072175-1668379428661059-949413147787357670-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-974343829-1668378328661169-7377666455322154548-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -178,6 +178,19 @@
       "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-enilton-2-png",
       "markdownEvidence": [],
       "blockEvidence": []
+    },
+    {
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1701169",
+      "markdownEvidence": [],
+      "blockEvidence": [],
+      "parsedListing": {
+        "productNames": [
+          "BEBIDA LACTEA TIROL DE 900ML"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2026-12-28T02:59:59.000Z"
+      }
     },
     {
       "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1529713",
@@ -888,19 +901,6 @@
       "parsedListing": {
         "productNames": [
           "BATATA PRÉ FRITA UAI 2KG"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2026-12-28T02:59:59.000Z"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1701169",
-      "markdownEvidence": [],
-      "blockEvidence": [],
-      "parsedListing": {
-        "productNames": [
-          "BEBIDA LACTEA TIROL DE 900ML"
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,
