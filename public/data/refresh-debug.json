@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T16:37:59.176Z",
-  "sourceGeneratedAt": "2026-12-29T16:37:52.191Z",
-  "sourceCandidateCount": 123,
+  "generatedAt": "2026-12-29T21:14:40.506Z",
+  "sourceGeneratedAt": "2026-12-29T21:14:36.109Z",
+  "sourceCandidateCount": 124,
   "sourceSkippedCount": 0,
   "sourceSkipped": [],
-  "publicDealCount": 123,
+  "publicDealCount": 124,
   "expiredDealCount": 0,
-  "warningCount": 86,
+  "warningCount": 87,
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-990667058-1672506744914994-6119944810749182593-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-975072175-1668379428661059-949413147787357670-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -26,7 +26,9 @@
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-ofertas-validas-de-26-12-ate-27-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-2-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-ofertas-validas-de-26-12-ate-27-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-1-1-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1629516: Categoria inferida com baixa confianca.",
+    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1998406: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1963941: Categoria inferida com baixa confianca.",
+    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2620648: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1642743: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2214304: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2733157: Categoria inferida com baixa confianca.",
@@ -35,7 +37,6 @@
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2575454: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1802342: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1620597: Categoria inferida com baixa confianca.",
-    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1998406: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1620582: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2677525: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2514224: Categoria inferida com baixa confianca.",
@@ -101,7 +102,7 @@
     "attempted": 17,
     "succeeded": 0,
     "failed": 17,
-    "skipped": 106,
+    "skipped": 107,
     "errors": [
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-990667058-1672506744914994-6119944810749182593-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-975072175-1668379428661059-949413147787357670-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
@@ -128,7 +129,7 @@
     "attempted": 0,
     "succeeded": 0,
     "failed": 0,
-    "skipped": 123,
+    "skipped": 124,
     "errors": []
   }
 }
