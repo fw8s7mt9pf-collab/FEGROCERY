@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T01:25:10.660Z",
-  "sourceGeneratedAt": "2027-01-01T01:25:05.373Z",
-  "sourceCandidateCount": 122,
+  "generatedAt": "2027-01-01T16:48:38.209Z",
+  "sourceGeneratedAt": "2027-01-01T16:48:30.581Z",
+  "sourceCandidateCount": 119,
   "sourceSkippedCount": 0,
   "sourceSkipped": [],
-  "publicDealCount": 122,
+  "publicDealCount": 119,
   "expiredDealCount": 0,
-  "warningCount": 86,
+  "warningCount": 84,
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-989039083-1675091877989814-3244036706168496-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-981824929-1675092961323039-2368169991853024938-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -15,7 +15,6 @@
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-983800774-1675094074656261-659902259797114634-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-991231126-1674011134764555-6931542036974425731-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-983722273-1675089477990054-4943835971465588486-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
-    "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-982573549-1675044304661238-8954102808697015579-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-ofertas-validas-de-26-12-ate-27-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-ofertas-validas-de-26-12-ate-27-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-1-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-enilton-card-1-png: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -92,16 +91,15 @@
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1603608: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1539316: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2095936: Categoria inferida com baixa confianca.",
-    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2318689: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2741627: Categoria inferida com baixa confianca."
   ],
   "ocr": {
     "provider": "mistral-ocr",
     "enabled": true,
-    "attempted": 20,
+    "attempted": 19,
     "succeeded": 0,
-    "failed": 20,
-    "skipped": 102,
+    "failed": 19,
+    "skipped": 100,
     "errors": [
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-989039083-1675091877989814-3244036706168496-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-981824929-1675092961323039-2368169991853024938-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
@@ -110,7 +108,6 @@
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-983800774-1675094074656261-659902259797114634-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-991231126-1674011134764555-6931542036974425731-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-983722273-1675089477990054-4943835971465588486-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-      "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-982573549-1675044304661238-8954102808697015579-n-jpg: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-ofertas-validas-de-26-12-ate-27-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-ofertas-validas-de-26-12-ate-27-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-1-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
       "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-enilton-card-1-png: Mistral OCR returned 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
@@ -131,7 +128,7 @@
     "attempted": 0,
     "succeeded": 0,
     "failed": 0,
-    "skipped": 122,
+    "skipped": 119,
     "errors": []
   }
 }
