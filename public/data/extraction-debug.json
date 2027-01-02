@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:13:12.132Z",
+  "generatedAt": "2027-01-02T15:31:20.757Z",
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-989039083-1675091877989814-3244036706168496-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-981824929-1675092961323039-2368169991853024938-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -43,7 +43,6 @@
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2431856: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2431852: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2318701: Categoria inferida com baixa confianca.",
-    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1537558: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2743832: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2087651: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2730518: Categoria inferida com baixa confianca.",
@@ -181,6 +180,19 @@
       "id": "krolow-https-macroatacadokrolow-com-br-wp-content-uploads-2026-12-ofertas-validas-de-26-12-ate-27-12-2026-enquanto-durarem-os-estoques-imagens-meramente-ilustrativas-1-1-png",
       "markdownEvidence": [],
       "blockEvidence": []
+    },
+    {
+      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2730348",
+      "markdownEvidence": [],
+      "blockEvidence": [],
+      "parsedListing": {
+        "productNames": [
+          "LOMBO DE PORCO AURORA S/PELE CONGELADA KG"
+        ],
+        "productCount": 1,
+        "hasMoreThanThreeProducts": false,
+        "validUntil": "2027-01-05T02:59:59.000Z"
+      }
     },
     {
       "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2658417",
@@ -682,19 +694,6 @@
       "parsedListing": {
         "productNames": [
           "LINGUICA MISTA NOBRE 700G"
-        ],
-        "productCount": 1,
-        "hasMoreThanThreeProducts": false,
-        "validUntil": "2027-01-05T02:59:59.000Z"
-      }
-    },
-    {
-      "id": "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1537558",
-      "markdownEvidence": [],
-      "blockEvidence": [],
-      "parsedListing": {
-        "productNames": [
-          "BATATA PRÉ FRITA UAI 2KG"
         ],
         "productCount": 1,
         "hasMoreThanThreeProducts": false,

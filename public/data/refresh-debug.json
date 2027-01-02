@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T01:13:12.132Z",
-  "sourceGeneratedAt": "2027-01-02T01:13:08.617Z",
+  "generatedAt": "2027-01-02T15:31:20.757Z",
+  "sourceGeneratedAt": "2027-01-02T15:31:11.303Z",
   "sourceCandidateCount": 119,
   "sourceSkippedCount": 0,
   "sourceSkipped": [],
   "publicDealCount": 119,
   "expiredDealCount": 0,
-  "warningCount": 84,
+  "warningCount": 83,
   "warnings": [
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-989039083-1675091877989814-3244036706168496-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
     "grupo-roxo-https-www-gruporoxo-com-br-wp-content-uploads-2018-12-981824929-1675092961323039-2368169991853024938-n-jpg: Categoria inferida com baixa confianca. Validade nao encontrada; oferta expira automaticamente em 48 horas.",
@@ -50,7 +50,6 @@
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2431856: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2431852: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2318701: Categoria inferida com baixa confianca.",
-    "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-1537558: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2743832: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2087651: Categoria inferida com baixa confianca.",
     "mercado-prado-https-clubeamigosdoprado-crescevendas-com-oferta-2730518: Categoria inferida com baixa confianca.",
